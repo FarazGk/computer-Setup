@@ -1,0 +1,183 @@
+{
+  "version": 4,
+  "lines": [
+    [
+      {
+        "id": "1",
+        "type": "current-working-dir",
+        "color": "cyan"
+      },
+      {
+        "id": "2",
+        "type": "separator"
+      },
+      {
+        "id": "3",
+        "type": "free-memory",
+        "color": "brightBlack"
+      },
+      {
+        "id": "4",
+        "type": "separator"
+      },
+      {
+        "id": "7",
+        "type": "model",
+        "color": "yellow"
+      },
+      {
+        "id": "65c0b15c-e64f-4922-9baa-d89593c88c1d",
+        "type": "separator"
+      },
+      {
+        "id": "3ea8f25d-51a2-4fcb-b584-501d0568d074",
+        "type": "thinking-effort",
+        "color": "yellow"
+      },
+      {
+        "id": "26033eab-6b9c-4fdd-8332-6ebccf338eb0",
+        "type": "separator"
+      }
+    ],
+    [
+      {
+        "id": "698b2577-f2b7-4e25-995c-866523854cfb",
+        "type": "git-branch",
+        "color": "brightRed"
+      },
+      {
+        "id": "3a4d0cb0-728b-4c13-9695-ef3101d15de8",
+        "type": "separator"
+      },
+      {
+        "id": "e3fd3cec-50ac-4a9b-910d-c09b96bb027c",
+        "type": "worktree-name",
+        "color": "brightMagenta"
+      },
+      {
+        "id": "111280c6-4274-41a4-ad7d-34db5660a3e9",
+        "type": "separator"
+      },
+      {
+        "id": "f03ae39d-30da-44dc-9d96-5693bc23d4ca",
+        "type": "worktree-branch",
+        "color": "brightRed"
+      },
+      {
+        "id": "f78919b5-5dcd-4467-90c0-9593bf2ce36f",
+        "type": "separator"
+      },
+      {
+        "id": "cfd1805d-2529-4730-a765-f04238aeffbd",
+        "type": "git-changes",
+        "color": "brightBlue"
+      },
+      {
+        "id": "0cb24eee-bc75-4a55-a115-ac6e31c3058e",
+        "type": "separator"
+      },
+      {
+        "id": "1a3e237f-e8b5-4127-a9ef-5534ee2d4f7e",
+        "type": "git-ahead-behind"
+      },
+      {
+        "id": "74588fcc-2b53-4c68-aba1-493a1b6dd392",
+        "type": "separator"
+      },
+      {
+        "id": "180a7705-27b5-4fa6-9e62-64c6737acbbd",
+        "type": "git-conflicts"
+      },
+      {
+        "id": "0def3d5c-822b-4d94-be75-de8a51a43102",
+        "type": "separator"
+      },
+      {
+        "id": "9190a246-b887-45bf-bcb2-857a153e01c2",
+        "type": "context-bar",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "id": "3bc9fd77-ef6b-489d-aecd-2d867db792a1",
+        "type": "session-usage",
+        "color": "yellow"
+      },
+      {
+        "id": "ced55074-79aa-4259-b31d-b412c0a1279b",
+        "type": "separator"
+      },
+      {
+        "id": "28748cb5-290f-4f74-90e3-3f6c16a81154",
+        "type": "weekly-usage",
+        "color": "yellow"
+      },
+      {
+        "id": "c8acf967-f96f-4b68-8ab0-c70947211a87",
+        "type": "separator"
+      },
+      {
+        "id": "bb7c717f-c9ea-429d-a5ac-79d931ba0060",
+        "type": "session-cost",
+        "color": "red"
+      },
+      {
+        "id": "16818ae2-cf2e-4884-a028-5c5554d0011d",
+        "type": "separator"
+      },
+      {
+        "id": "a435b95d-e0c7-4da0-b476-d5d8e7056e76",
+        "type": "tokens-input",
+        "color": "brightBlack"
+      },
+      {
+        "id": "5a588495-eeef-4325-bfa0-8c74418620f2",
+        "type": "separator"
+      },
+      {
+        "id": "cc07852e-db42-4735-955d-97d93bf782c6",
+        "type": "tokens-output",
+        "color": "brightBlack"
+      },
+      {
+        "id": "f9779186-7d5f-434a-91b7-189e936fb2f5",
+        "type": "separator",
+        "color": "white"
+      },
+      {
+        "id": "a7a0ea41-dd20-4382-86ac-4fc8d4d11414",
+        "type": "tokens-total",
+        "color": "brightBlack"
+      },
+      {
+        "id": "7855ef5a-934f-4e40-a225-93e4a99eae1e",
+        "type": "separator"
+      },
+      {
+        "id": "ccc3759a-cea7-4d17-af11-42eca7a814fa",
+        "type": "tokens-cached",
+        "color": "yellow"
+      }
+    ]
+  ],
+  "flexMode": "full-minus-40",
+  "compactThreshold": 60,
+  "colorLevel": 2,
+  "inheritSeparatorColors": false,
+  "globalBold": false,
+  "minimalistMode": false,
+  "powerline": {
+    "enabled": false,
+    "separators": [
+      ""
+    ],
+    "separatorInvertBackground": [
+      false
+    ],
+    "startCaps": [],
+    "endCaps": [],
+    "autoAlign": false,
+    "continueThemeAcrossLines": false
+  }
+}
